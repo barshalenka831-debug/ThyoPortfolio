@@ -1,0 +1,24 @@
+.counter-box {
+    transition: transform 0.3s ease;
+}
+
+.counter-number {
+    line-height: 1;
+    font-size: 55px;
+    font-weight: 700;
+    color: #1ba12d;
+}
+
+.counter-text {
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #000000;
+    font-size: 20px;
+    font-weight: bold;
+
+}
+@media (max-width:768px){
+    .counter-text{
+        font-size: 15px;
+    }
+}

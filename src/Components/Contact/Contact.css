@@ -1,0 +1,82 @@
+.hero-wrap{
+    background-image:url('../../assets/Image/Slider.jpg');
+    background-position: center;
+}
+.row h2{
+    color: black;
+    font-size: 22px;
+}
+#address{
+  color: #fff;  
+}
+.wrapper {
+    width: 100%;
+}
+
+.contact-wrap {
+    background: #fff;
+}
+
+.info-wrap {
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.info-wrap h3 {
+    color: #fff;
+}
+
+
+.info-wrap .dbox:last-child {
+    margin-bottom: 0;
+}
+
+.info-wrap .dbox p {
+    margin-bottom: 0;
+}
+
+.info-wrap .dbox p span {
+    color: #fff;
+}
+
+.info-wrap .dbox p a {
+    color: #fff;
+}
+
+.info-wrap .dbox .icon {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    border: 2px solid rgba(255, 255, 255, 0.2);
+}
+
+.info-wrap .dbox .icon span {
+    font-size: 20px;
+    color: #fff;
+}
+
+.info-wrap .dbox .text {
+    width: calc(100% - 50px);
+}
+
+.contactForm .label {
+    color: #000000;
+    text-transform: uppercase;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.contactForm .form-control {
+    border: none;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+    padding: 0;
+}
+
+.submitbutton{
+    padding: 14px 28px;
+    width: 100%;
+    border-radius: 4px;
+    border: none;
+    background-color: #1ba12d;
+    color: #fff;
+    margin-top: 25px;
+}

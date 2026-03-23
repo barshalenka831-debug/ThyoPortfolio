@@ -1,0 +1,33 @@
+.floating-buttons {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  z-index: 9999;
+}
+
+.floating-buttons a {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  color: #fff;
+  font-size: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 10px rgba(197, 97, 97, 0.3);
+  transition: transform 0.3s ease;
+}
+.floating-buttons a:hover {
+  transform: scale(1.1);
+}
+
+.call-btn {
+  background-color: red;
+}
+
+.whatsapp-btn {
+  background-color: #25d366;
+}

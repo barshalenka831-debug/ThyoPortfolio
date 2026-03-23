@@ -1,0 +1,108 @@
+.faq-subtitle {
+    font-size: 20px;
+    display: block;
+    font-weight: 600;
+    color: #1ba12d;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-top: 37px;
+}
+.text-p{
+    font-size: 15px;
+    font-weight: bold;
+}
+.faq-title {
+    font-size: 35px !important;
+    font-weight: 800;
+}
+
+.faq-heading .faq-title {
+    font-weight: lighter;
+}
+
+@media (max-width: 767.98px) {
+    .heading-section h2 {
+        font-size: 28px;
+    }
+}
+
+.heading-section.heading-section-white .subheading {
+    color: #000000;
+}
+
+.heading-section.heading-section-white h2 {
+    color: #000000;
+}
+
+.heading-section.heading-section-white p {
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.faq-question {
+    width: 100%;
+    background: #fff;
+    margin-bottom: 10px;
+    border-radius: 40px;
+    font-size: 18px;
+    box-shadow: 0px 2px 8px -4px rgba(0, 0, 0, 0.21) !important;
+    border: none;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.faq-question:hover,
+.faq-question.faq-active {
+    background-color: #1ba12d;
+    color: #fff;
+}
+
+.faq-arrow {
+    transition: transform 0.3s ease;
+}
+
+.faq-arrow-open {
+    transform: rotate(180deg);
+}
+
+.faq-answer {
+    padding: 15px 20px;
+    background: #f9f9f9;
+}
+
+.faq-section .faq-images {
+    margin-top: 40px;
+    position: relative;
+    height: 700px;
+    z-index: 1;
+}
+
+.faq-images .faq-image-main {
+    height: 400px;
+    width: 80%;
+    border-radius: 4px;
+    background-position: center;
+    background-size: cover;
+    box-shadow: 17px 25px 56px -22px rgba(0, 0, 0, 0.38);
+}
+
+.faq-images .faq-image-secondary {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    height: 350px;
+    width: 80%;
+    border-radius: 4px;
+    background-position: center;
+    background-size: cover;
+    box-shadow: 17px 25px 56px -22px rgba(0, 0, 0, 0.38);
+    z-index: -1;
+}
+
+/* .faq-section {
+    background-color: #f8f9fd;
+} */

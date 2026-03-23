@@ -1,0 +1,247 @@
+.testimony-section {
+    background: linear-gradient(to top, #f8f9fd 40%, #8fd0d2);
+    padding: 30px 0;
+}
+
+.name {
+    font-weight: 500;
+    font-size: 20px;
+    margin-bottom: 0;
+    color: #000000;
+}
+
+.position {
+    font-size: 14px;
+    color: #333333;
+}
+
+.subheading {
+    font-size: 17px;
+    letter-spacing: 2px;
+    font-weight: 600;
+    color: #078407;
+}
+
+.heading {
+    font-size: 35px !important;
+    font-weight: 800;
+}
+
+.testimony-card {
+    background: #fff;
+    padding: 40px 30px;
+    border-radius: 5px;
+    display: block;
+    position: relative;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+
+}
+
+.quote-icon {
+    font-size: 20px;
+    color: white;
+    background-color: #1ba12d;
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1;
+    left: 20px;
+    top: 20px;
+    position: relative;
+}
+
+.text {
+    color: #777;
+    font-size: 17px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.user-img {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-size: cover;
+    background-position: center;
+}
+
+.name {
+    margin: 0;
+    font-weight: 600;
+}
+
+.position {
+    font-size: 16px;
+    color: #999;
+}
+.testimony-sections h2{
+    font-weight: lighter;
+    font-size: 25px;
+}
+/* Swiper dots */
+.swiper-pagination-bullet {
+    background: #fff;
+    opacity: 0.6;
+    height: 14px;
+    border: 1px solid #e6e6e6;
+    width: 14px;
+    /* margin-top: 10px; */
+}
+
+.swiper-pagination-bullet-active {
+    background: #2dbb2d;
+
+    border-radius: 50%;
+    opacity: 1;
+}
+.swiper-pagination {
+    margin-top: 20px;
+    position: relative;
+}
+.ftco-faqs .img-faqs {
+    position: relative;
+    height: 700px;
+    z-index: 0;
+}
+
+.ftco-faqs .img {
+    height: 400px;
+    width: 80%;
+    border-radius: 4px;
+    -webkit-box-shadow: 17px 25px 56px -22px rgba(0, 0, 0, 0.38);
+    -moz-box-shadow: 17px 25px 56px -22px rgba(0, 0, 0, 0.38);
+    box-shadow: 17px 25px 56px -22px rgba(0, 0, 0, 0.38);
+}
+
+.ftco-faqs .img.img-2 {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    width: 80%;
+    z-index: -1;
+}
+
+.ftco-faqs .myaccordion {
+    margin: 0 auto;
+    overflow: hidden;
+}
+
+.ftco-faqs .myaccordion .card,
+.ftco-faqs .myaccordion .card:last-child .card-header {
+    border: none;
+    background: transparent;
+}
+
+.ftco-faqs .myaccordion .card-header {
+    border: none;
+    background: transparent;
+}
+
+.ftco-faqs .myaccordion .card-header p {
+    position: relative;
+    font-weight: 500;
+    font-size: 18px;
+    text-align: left;
+}
+
+.ftco-faqs .myaccordion .fa {
+    font-size: 16px;
+    color: rgba(0, 0, 0, 0.3);
+}
+
+.ftco-faqs .myaccordion .btn {
+    width: 100%;
+    font-weight: 600;
+    color: black;
+    padding: 0;
+    text-transform: capitalize;
+    letter-spacing: 0;
+    border-radius: 0 !important;
+    margin-bottom: 10px;
+    border-radius: 40px !important;
+    -webkit-box-shadow: 0px 2px 8px -4px rgba(0, 0, 0, 0.21) !important;
+    -moz-box-shadow: 0px 2px 8px -4px rgba(0, 0, 0, 0.21) !important;
+    box-shadow: 0px 2px 8px -4px rgba(0, 0, 0, 0.21) !important;
+}
+
+.ftco-faqs .myaccordion .btn-link:hover,
+.ftco-faqs .myaccordion .btn-link:focus {
+    text-decoration: none;
+}
+
+.ftco-faqs [data-toggle="collapse"] .fa:before {
+    content: "\f078";
+    font-family: "FontAwesome";
+    font-style: normal;
+}
+
+.ftco-faqs [data-toggle="collapse"].collapsed .fa:before {
+    content: "\f077";
+    font-family: "FontAwesome";
+    font-style: normal;
+}
+
+.ftco-faqs button[aria-expanded="true"] {
+    background-color: #1ba12d;
+    color: #fff !important;
+}
+
+.ftco-faqs button[aria-expanded="true"] .fa {
+    color: #fff !important;
+}
+
+.ftco-faqs button[aria-expanded="false"] {
+    background-color: #fff;
+}
+
+.ftco-faqs .card-body ol li {
+    margin-bottom: 10px;
+    padding-left: 10px;
+    color: rgba(0, 0, 0, 0.8);
+}
+
+.ftco-faqs .card-body ol li:last-child {
+    margin-bottom: 0;
+}
+
+.image-popup {
+    cursor: -webkit-zoom-in;
+    cursor: -moz-zoom-in;
+    cursor: zoom-in;
+}
+
+.mfp-with-zoom .mfp-container,
+.mfp-with-zoom.mfp-bg {
+    opacity: 0;
+    -webkit-backface-visibility: hidden;
+    -webkit-transition: all 0.3s ease-out;
+    -moz-transition: all 0.3s ease-out;
+    -o-transition: all 0.3s ease-out;
+    transition: all 0.3s ease-out;
+}
+
+.mfp-with-zoom.mfp-ready .mfp-container {
+    opacity: 1;
+}
+
+.mfp-with-zoom.mfp-ready.mfp-bg {
+    opacity: 0.8;
+}
+
+.mfp-with-zoom.mfp-removing .mfp-container,
+.mfp-with-zoom.mfp-removing.mfp-bg {
+    opacity: 0;
+}
+
+.block-20 {
+    overflow: hidden;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center center;
+    height: 250px;
+    position: relative;
+    display: block;
+}

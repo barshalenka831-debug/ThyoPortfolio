@@ -1,0 +1,11 @@
+.ftco-section h2{
+    font-size: 26px;
+    font-weight: bold;
+}
+.subscribe-form .form-group .submit {
+    color: #fff !important;
+    background: #1ba12d !important;
+    border-radius: 0px 5px 5px 0px;
+    font-size: 16px;
+    border: none;
+}

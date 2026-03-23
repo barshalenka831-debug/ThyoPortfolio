@@ -1,0 +1,52 @@
+.heading-sections h2{
+font-size: 35px;
+font-weight: lighter
+}
+.heading-sections span{
+    color: #1ba12d;
+    font-size: 20px;
+}
+.news-sections{
+  padding-top: 0 !important;
+  margin-top: 35px;
+}
+.blog-entry .text .meta-chat {
+    color: #1ba12d;
+}
+
+.blog-entry .text .read {
+    color: #000000;
+    font-size: 14px;
+}
+
+.blog-entry .meta>div {
+    display: inline-block;
+    margin-right: 5px;
+    margin-bottom: 5px;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.blog-entry .text .heading {
+    font-size: 18px !important;
+    margin-bottom: 16px;
+    font-weight: 400;
+}
+.blog-entry {
+    background: #fff;
+    -webkit-box-shadow: 0px 10px 18px -8px rgba(0, 0, 0, 0.1);
+    box-shadow: 0px 10px 18px -8px rgba(0, 0, 0, 0.1);
+} 
+
+@media (min-width: 768px) {
+    .blog-entry {
+        margin-bottom: 40px;
+    }
+}
+
+@media (max-width: 767.98px) {
+    .blog-entry {
+        margin-bottom: 30px;
+    }
+}
